@@ -26,6 +26,7 @@ Site: https://makecv.org · Contact: privacy@makecv.org
 - [Resume vs CV](https://makecv.org/resume-vs-cv): what each word means in the US, UK, Europe and academia.
 - [UK CV template](https://makecv.org/cv-template): UK and Irish CV conventions and the personal statement.
 - [Resume summary examples](https://makecv.org/resume-summary-examples): a formula and 20 examples by career stage and field.
+- [Resume examples by job](https://makecv.org/resume-examples): 12 jobs (cashier, customer service, retail sales associate, server, receptionist, administrative assistant, warehouse worker, barista, teacher, software engineer, registered nurse, project manager), each with three summaries, hard and soft skills, bullet points, a no-experience section and the recommended template. Examples are fictional.
 - [Skills for your resume](https://makecv.org/resume-skills): choosing and wording skills, lists for 12 fields.
 - [Resume with no experience](https://makecv.org/resume-with-no-experience): students and first jobs.
 

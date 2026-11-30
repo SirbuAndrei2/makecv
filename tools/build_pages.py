@@ -40,7 +40,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 PAGES = ROOT / "tools" / "pages"
 SITE = "https://makecv.org"
-HOME_LASTMOD = "2026-10-29"  # bump when index.html content changes (also the lastmod of /ro and /ru)
+HOME_LASTMOD = "2026-11-30"  # bump when index.html content changes (also the lastmod of /ro and /ru)
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_i18n  # noqa: E402
 LANGS = ["en"] + build_i18n.LANGS
@@ -258,7 +258,7 @@ CHROME_EN = {"skip": "Skip to content", "logo_aria": "MakeCV — Free Resume Bui
 CHROME_KEYS = set(CHROME_EN) | {"nav", "foot_text", "foot_cols", "foot_site", "foot_bottom", "months", "date_fmt", "tpl", "cta"}
 
 NAV = [("/resume-templates", "Templates"), ("/how-to-write-a-resume", "How to write"),
-       ("/ats-resume", "ATS guide"), ("/resume-vs-cv", "Resume vs CV"), ("/resume-format", "Format")]
+       ("/ats-resume", "ATS guide"), ("/resume-examples", "Examples"), ("/resume-format", "Format")]
 
 
 def chrome(lang):
@@ -273,7 +273,8 @@ def parse(fragment):
     meta = json.loads(m.group(1))
     meta["body"] = text[m.end():]
     meta["src"] = str(fragment.relative_to(PAGES))
-    meta["lang"] = fragment.parent.name if fragment.parent != PAGES else "en"
+    # tools/pages/ro/… and tools/pages/ru/… are languages; any other subfolder (resume-examples/) is English.
+    meta["lang"] = fragment.parent.name if fragment.parent.name in build_i18n.LANGS else "en"
     if meta["lang"] != "en" and not meta["path"].startswith(f"/{meta['lang']}/"):
         sys.exit(f"{fragment}: a {meta['lang']} page's path must start with /{meta['lang']}/")
     for k in ("path", "title", "description", "h1", "nav_label", "blurb", "updated"):
@@ -350,6 +351,7 @@ def footer(pages, lang="en"):
         return f'<nav aria-label="{title}"><div class="foot-title">{title}</div><ul>{lis}</ul></nav>'
     tpl = [(p["path"], p["nav_label"]) for p in pages if p.get("group") == "templates"]
     guides = [(p["path"], p["nav_label"]) for p in pages if p.get("group") == "guides"]
+    examples = [(p["path"], p["nav_label"]) for p in pages if p.get("group") == "examples"]
     site = [("/", "Free resume builder")] + [(p["path"], p["nav_label"]) for p in pages if p.get("group") == "site"]
     return f'''<footer class="site-footer">
   <div class="foot-grid">
@@ -359,6 +361,7 @@ def footer(pages, lang="en"):
     </div>
     {col("Resume templates", tpl)}
     {col("Guides", guides)}
+    {col("Resume examples", examples)}
     {col("MakeCV", site)}
   </div>
   <div class="foot-bottom"><span>© 2026 MakeCV</span><span>No sign-up · No watermark · Data stays in your browser</span></div>
@@ -432,7 +435,7 @@ def render(meta, pages, by_path):
         cards = "".join(f'<a class="rel-card" href="{r["path"]}"><span class="rel-title">{esc(r["nav_label"])}</span><span class="rel-blurb">{esc(r["blurb"])}</span></a>' for r in rel)
         related_html = f'<section class="related" aria-labelledby="rel-h"><h2 id="rel-h">{esc(c["related_h"])}</h2><div class="rel-grid">{cards}</div></section>'
 
-    with_ads = not noindex and meta.get("group") in ("templates", "guides")
+    with_ads = not noindex and meta.get("group") in ("templates", "guides", "examples")
     if with_ads:
         body, n = re.subn(r'(<p class="lead">.*?</p>)', lambda m: m.group(1) + "\n" + AD_LEAD, body, count=1, flags=re.S)
         if not n:
@@ -538,7 +541,7 @@ def main(argv):
             sys.exit(f"tools/i18n/{lang}.json: \"templates\" needs every slug ({miss}) and \"ats\" Best/Good/Fair")
     pages = [parse(f) for f in sorted(PAGES.rglob("*.html"))]
     BUILT.update(p["path"] for p in pages)
-    order = {"templates": 0, "guides": 1, "site": 2}
+    order = {"templates": 0, "guides": 1, "examples": 2, "site": 3}
     pages.sort(key=lambda p: (order.get(p.get("group"), 3), p.get("order", 50), p["path"]))
     by_path = {p["path"]: p for p in pages}
     seen = {}

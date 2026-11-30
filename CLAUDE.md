@@ -222,7 +222,7 @@ Vitest + jsdom unit tests for the step-1 form (`npm install` once, then `npm tes
 
 ## Content pages
 
-Every page except the builders is generated: edit `tools/pages/<name>.html` (or `tools/pages/ro|ru/<name>.html`, see *Languages*) (a JSON meta block in an HTML comment, then the article body), then run
+Every page except the builders is generated: edit `tools/pages/<name>.html` (or `tools/pages/ro|ru/<name>.html`, see *Languages*; any other subfolder such as `tools/pages/resume-examples/` is English) (a JSON meta block in an HTML comment, then the article body), then run
 
 ```bash
 python3 tools/build_pages.py
@@ -242,6 +242,8 @@ It writes the page to the served path (`/resume-templates/modern` → `resume-te
 | `/cv-template` | cv-template.html | CV template (UK), UK CV format, personal statement |
 | `/resume-summary-examples` | resume-summary-examples.html | resume summary examples |
 | `/resume-skills` | resume-skills.html | skills for resume, resume skills list |
+| `/resume-examples` | resume-examples.html | resume examples by job (hub, CollectionPage; in the header nav as "Examples") |
+| `/resume-examples/<job>` | resume-examples/<job>.html (12) | "<job> resume example / skills / summary": cashier, customer-service, retail-sales-associate, server, receptionist, administrative-assistant, warehouse-worker, barista, teacher, software-engineer, registered-nurse, project-manager. Group `examples`: ads like guides, own footer column "Resume examples". Model: cashier.html (lead, 3 summaries, `.skill-cols` hard/soft, 6 bullets, no-experience section, recommended template + CTA). Competitor analysis: `../audits/makecv.org/2026-11-30-seo/COMPETITORS.md` |
 | `/resume-with-no-experience` | resume-with-no-experience.html | resume with no experience, student resume |
 | `/about`, `/privacy` | about.html, privacy.html | trust pages (privacy = the modal's text: keep in sync) |
 | `/404` (noindex) | 404.html | served for unknown URLs (`not_found_handling: "404-page"`) |

@@ -2,15 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://makecv.org/</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://makecv.org/ro</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://makecv.org/ru</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://makecv.org/resume-templates</loc>
@@ -54,7 +54,7 @@
   </url>
   <url>
     <loc>https://makecv.org/resume-templates/harvard</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://makecv.org/resume-templates/student</loc>
@@ -114,15 +114,67 @@
   </url>
   <url>
     <loc>https://makecv.org/resume-summary-examples</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://makecv.org/resume-examples</loc>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://makecv.org/resume-skills</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://makecv.org/resume-with-no-experience</loc>
     <lastmod>2026-10-27</lastmod>
+  </url>
+  <url>
+    <loc>https://makecv.org/resume-examples/cashier</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://makecv.org/resume-examples/customer-service</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://makecv.org/resume-examples/retail-sales-associate</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://makecv.org/resume-examples/server</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://makecv.org/resume-examples/receptionist</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://makecv.org/resume-examples/administrative-assistant</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://makecv.org/resume-examples/warehouse-worker</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://makecv.org/resume-examples/barista</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://makecv.org/resume-examples/teacher</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://makecv.org/resume-examples/software-engineer</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://makecv.org/resume-examples/registered-nurse</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://makecv.org/resume-examples/project-manager</loc>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://makecv.org/about</loc>
