@@ -50,8 +50,8 @@ Site: https://makecv.org · Contact: privacy@makecv.org
 
 ## Articles
 - [All articles](https://makecv.org/blog): practical articles from the MakeCV team, newest first.
-- [A 7.4-second skim and an ATS: one resume for two readers](https://makecv.org/blog/resume-7-seconds-and-ats): A recruiter's first skim of a resume took about 7.4 seconds in a 2018 study, and an ATS reads the page too, so lay out one resume that works for both.
-- [Swap endless applying for 40 employers and a few peers](https://makecv.org/blog/endless-applying-and-job-search-faults): If your job search has turned into endless applying, you can work a list of about 40 target employers, get peer feedback and prepare for the offer call.
+- [One resume for every job, or one per posting?](https://makecv.org/blog/resume-7-seconds-and-ats): Tailoring a resume to each posting takes research, and a 7.4-second skim and an ATS reward a clean layout. Here is the method, the layout and the page limit.
+- [A list of about 40 employers replaces endless applying](https://makecv.org/blog/endless-applying-and-job-search-faults): A search that has turned into endless applying can run on a list of about 40 target employers, a few peers who read your resume and a prepared offer call.
 
 ## About
 - [About MakeCV](https://makecv.org/about) · [Privacy policy](https://makecv.org/privacy) · [Sitemap](https://makecv.org/sitemap.xml)
