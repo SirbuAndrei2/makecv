@@ -1,32 +1,30 @@
 ---
-title: "Endless applying and four other job search faults"
-description: "Five faults that weaken a job search, from endless applying to an offer call with no question ready, and how to fix each one."
+title: "Swap endless applying for 40 employers and a few peers"
+description: "If your job search has turned into endless applying, you can work a list of about 40 target employers, get peer feedback and prepare for the offer call."
 date: 2026-12-24T11:07:50Z
 category: Job search and networking
 tags: [job search, networking, negotiation, job offer]
 source:
   book: makecv-reading-guide
-  location: Section 04 (Interviews and negotiation); Section 03 (The job search and networking)
+  location: Section 03 (The job search and networking); Section 04 (Interviews and negotiation)
 ---
 
-You can spend weeks sending online applications and still not have written to a single person inside the companies you want. That is the first of five faults you can meet between the early weeks of a search and the offer call itself, and each one has a fix you can put in place before the call (or, for the last one, during it).
+## What can you do instead of endless applying?
 
-## Weeks of online applications and no one inside
+Build a list of about 40 target employers, rank them, and each week contact insiders at the top few with short, low-pressure emails, then track who replies. Steve Dalton, a Duke career consultant, offered it as a time-boxed system in place of endless applying. You can plan the weeks when your search drags on, and the day an offer comes in, the same way.
 
-Steve Dalton, a career consultant at Duke, built a time-boxed system that replaces endless applying with a focused routine. You draw up a list of target employers, rank them, then reach people inside them with short, low-pressure emails and keep track of who replies. It suits organized job seekers who want a repeatable weekly process. Start with about 40 employers in order of priority, and each week, instead of only sending online applications, write to insiders at the top few.
+## Who can tell you what your resume is missing?
 
-## Vague bullets nobody points out
+Two or three other job seekers can, if you ask them to review your resume and target role each week. Peers often spot vague bullets you no longer see (more on [how a resume gets read](/blog/resume-7-seconds-and-ats/)). Phyl Terry's method for people stuck in a long search was a small Job Search Council, fellow job seekers who meet regularly, keep each other accountable and give honest feedback.
 
-Phyl Terry built his method around a small Job Search Council, a group of fellow job seekers who meet regularly, keep each other accountable and give honest feedback. He added exercises and templates for defining what you want and testing it with others, and the method suits people who feel isolated or stuck in a long search, especially mid-career professionals. The smallest version of it is two or three other job seekers who review your resume and your target role each week, since peers often spot vague bullets you no longer see (there is more on [how a resume gets read](/blog/resume-7-seconds-and-ats/)).
+## Why line up interviews so the offers land together?
 
-## One offer and nothing to set beside it
+Competing offers are your strongest negotiation lever, which is why you line up interview timelines so offers arrive close together. Gayle Laakmann McDowell and three co-authors took it up in their 2025 follow-up to *Cracking the Coding Interview* (best for software engineers and CS students).
 
-Gayle Laakmann McDowell followed up *Cracking the Coding Interview* in 2025 with a book written with Mike Mroczka, Aline Lerner and Nil Mamano, and besides tough coding interviews it took on lining up offers at the same time and negotiating. If you're a software engineer or a CS student with several interviews ahead, line up the timelines so the offers arrive close together, because competing offers are your strongest negotiation lever.
+## What do you say when the offer comes in?
 
-## Nothing written down about what you need
+Ask a calibrated question, like how there might be flexibility on the base salary, then stay quiet and listen. Chris Voss, a former FBI hostage negotiator, explained techniques built on listening and empathy, such as asking open "how" and "what" questions, and they translate well to salary talks and job offers.
 
-Alexandra Carter, a mediation expert at Columbia Law School, built her approach on ten questions. Five are for yourself, about what you need and why, and five you ask the other side to uncover their needs. It's a calm, preparation-first approach, suited to first-time negotiators and people who dislike confrontation. For a job, the first part happens on paper: write down, before an interview or offer call, what you really need from the job (pay, schedule, growth), so you know what to ask for.
+## What should you write down before an interview or an offer call?
 
-## The offer comes in and you have no question ready
-
-Chris Voss, a former FBI hostage negotiator, built his techniques on listening and empathy, such as labeling the other side's feelings and asking open "how" and "what" questions. They translate well to salary talks and job offers, and they suit anyone nervous about discussing pay or terms. When the offer comes in, ask a calibrated question, for example how there might be flexibility on the base salary, then stay quiet and listen.
+Write down what you really need from the job (pay, schedule, growth), so you know what to ask for. Alexandra Carter, a mediation expert at Columbia Law School, proposed ten questions, five to ask yourself about what you need and why, five to ask the other side to uncover their needs. Hers was a calm, preparation-first approach for first-time negotiators and people who dislike confrontation.
