@@ -240,11 +240,15 @@ It writes the page to the served path (`/resume-templates/modern` → `resume-te
 | `/ats-resume` | ats-resume.html | ATS friendly resume, is PDF ATS friendly, ATS resume builder |
 | `/resume-vs-cv` | resume-vs-cv.html | resume vs CV, difference between CV and resume |
 | `/cv-template` | cv-template.html | CV template (UK), UK CV format, personal statement |
+| `/cv-personal-statement-examples` | cv-personal-statement-examples.html | CV personal statement examples UK (no experience, students, 16 year olds, school leavers, career change). UK spelling |
 | `/resume-summary-examples` | resume-summary-examples.html | resume summary examples |
+| `/resume-objective-examples` | resume-objective-examples.html | resume objective examples for multiple jobs (high school, career change, customer service); explains objective vs summary and links to the summary page |
 | `/resume-skills` | resume-skills.html | skills for resume, resume skills list |
 | `/resume-examples` | resume-examples.html | resume examples by job (hub, CollectionPage; in the header nav as "Examples") |
-| `/resume-examples/<job>` | resume-examples/<job>.html (12) | "<job> resume example / skills / summary": cashier, customer-service, retail-sales-associate, server, receptionist, administrative-assistant, warehouse-worker, barista, teacher, software-engineer, registered-nurse, project-manager. Group `examples`: ads like guides, own footer column "Resume examples". Model: cashier.html (lead, 3 summaries, `.skill-cols` hard/soft, 6 bullets, no-experience section, recommended template + CTA). Competitor analysis: `../audits/makecv.org/2026-11-30-seo/COMPETITORS.md` |
+| `/resume-examples/<job>` | resume-examples/<job>.html (13) | "<job> resume example / skills / summary": cashier, customer-service, retail-sales-associate, server, receptionist, administrative-assistant, warehouse-worker, barista, fast-food, teacher, software-engineer, registered-nurse, project-manager. Group `examples`: ads like guides, own footer column "Resume examples". Model: cashier.html (lead, 3 summaries, `.skill-cols` hard/soft, 6 bullets, no-experience section, recommended template + CTA). Competitor analysis: `../audits/makecv.org/2026-11-30-seo/COMPETITORS.md` |
 | `/resume-with-no-experience` | resume-with-no-experience.html | resume with no experience, student resume |
+| `/high-school-student-resume` | high-school-student-resume.html | high school student resume with no work experience (first job, sample, what to put). Angle: teens' first job; links to the no-experience guide and the Student template |
+| `/career-change-resume` | career-change-resume.html | career change resume examples (summary, objective, transferable skills, sample) |
 | `/about`, `/privacy` | about.html, privacy.html | trust pages (privacy = the modal's text: keep in sync) |
 | `/404` (noindex) | 404.html | served for unknown URLs (`not_found_handling: "404-page"`) |
 

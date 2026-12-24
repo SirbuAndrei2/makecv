@@ -43,7 +43,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 PAGES = ROOT / "tools" / "pages"
 SITE = "https://makecv.org"
-HOME_LASTMOD = "2026-11-30"  # bump when index.html content changes (also the lastmod of /ro and /ru)
+HOME_LASTMOD = "2026-12-24"  # bump when index.html content changes (also the lastmod of /ro and /ru)
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_i18n  # noqa: E402
 import build_blog  # noqa: E402
@@ -193,7 +193,7 @@ def slug_page(slug):
 
 
 CTA = '''<aside class="cta-box">
-  <div><div class="cta-title">Build your resume now — free, no sign-up</div>
+  <div><div class="cta-title">Build your resume now: free, no sign-up</div>
   <p>Fill in your details once, switch between 14 templates, and download a PDF or a text-based ATS PDF. Nothing is uploaded: your resume stays in your browser.</p></div>
   <a class="btn-blue" href="/">Open the resume builder <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
 </aside>'''
@@ -254,7 +254,7 @@ ORG = {"@type": "Organization", "@id": f"{SITE}/#organization", "name": "MakeCV"
 
 I18N = {}  # lang → tools/i18n/<lang>.json, loaded in main()
 # Content-page chrome. English stays in code (exact current output); ro/ru come from tools/i18n/<lang>.json → "pages".
-CHROME_EN = {"skip": "Skip to content", "logo_aria": "MakeCV — Free Resume Builder", "free_pill": "100% Free",
+CHROME_EN = {"skip": "Skip to content", "logo_aria": "MakeCV, free resume builder", "free_pill": "100% Free",
              "build_btn": "Build my resume", "nav_aria": "Main", "nav_aria_m": "Main (mobile)", "lang_aria": "Language",
              "home": "Home", "breadcrumb_aria": "Breadcrumb", "faq_h": "Frequently asked questions",
              "related_h": "Keep reading", "ad": "Advertisement",

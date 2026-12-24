@@ -25,10 +25,14 @@ Site: https://makecv.org · Contact: privacy@makecv.org
 - [Resume format](https://makecv.org/resume-format): length, section order, PDF vs Word, A4 vs Letter, fonts, file names.
 - [Resume vs CV](https://makecv.org/resume-vs-cv): what each word means in the US, UK, Europe and academia.
 - [UK CV template](https://makecv.org/cv-template): UK and Irish CV conventions and the personal statement.
+- [CV personal statement examples (UK)](https://makecv.org/cv-personal-statement-examples): a three-part formula and 12 fictional UK personal statements for 16 year olds, school leavers, students, graduates, career changers and returners.
 - [Resume summary examples](https://makecv.org/resume-summary-examples): a formula and 20 examples by career stage and field.
-- [Resume examples by job](https://makecv.org/resume-examples): 12 jobs (cashier, customer service, retail sales associate, server, receptionist, administrative assistant, warehouse worker, barista, teacher, software engineer, registered nurse, project manager), each with three summaries, hard and soft skills, bullet points, a no-experience section and the recommended template. Examples are fictional.
+- [Resume objective examples](https://makecv.org/resume-objective-examples): when to use an objective instead of a summary, and 14 examples, including objectives that work across several kinds of jobs.
+- [Resume examples by job](https://makecv.org/resume-examples): 13 jobs (cashier, customer service, retail sales associate, server, receptionist, administrative assistant, warehouse worker, barista, fast food crew member, teacher, software engineer, registered nurse, project manager), each with three summaries, hard and soft skills, bullet points, a no-experience section and the recommended template. Examples are fictional.
 - [Skills for your resume](https://makecv.org/resume-skills): choosing and wording skills, lists for 12 fields.
 - [Resume with no experience](https://makecv.org/resume-with-no-experience): students and first jobs.
+- [High school student resume](https://makecv.org/high-school-student-resume): a full fictional sample resume for a teen's first job, objectives, skills and bullet points for clubs, sports and volunteering.
+- [Career change resume](https://makecv.org/career-change-resume): summaries, transferable skills by field, old-job bullet points rewritten for a new field, and a full fictional sample.
 
 ## Ghiduri în română (Romanian guides)
 - [Modele CV gratuite](https://makecv.org/ro/model-cv): the 14 templates compared, in Romanian.
