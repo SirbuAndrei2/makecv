@@ -143,7 +143,7 @@ Placement rule: ads sit where attention naturally pauses, never between the hero
 - Trade-offs vs before: no ad above the fold on step 1 (the old leaderboard sat under the hero), and the rails show on fewer screens because the step-1 live preview widens the content from 1280px. In exchange the form, picker and download are never interrupted, and the content pages gained a unit.
 - Mobile placements (2026-10-29): `form-m`, `picker-m` and the content-page `lead` slot brought the first phone ad of step 1 from 2.4 to 1.4 screens, of step 2 from 3.4 to 0.1 and of content pages from 5.6–6.6 to 0.7–0.8 (412×915). Desktop placements are unchanged; only the reserved heights grew by 6px to match the mounted size. Rails have no phone version: a 160px-wide unit does not fit beside the content. On phones the sticky Next bar now slides away for about 180px of scrolling while a 320×50 passes under it.
 - `@media print` hides `body > *`, so no ad reaches the ATS print.
-- `sw.js` is a kill switch for an old third-party push service worker removed on 2026-10-27: browsers that registered it keep re-fetching the file, and this version unregisters itself (dropping the push subscription) and reloads open tabs. It is served `no-cache`. Delete `sw.js` and its `_headers` entry after 2026-11-26.
+- `sw.js` (a kill switch for an old third-party push service worker removed on 2026-10-27) was deleted with its `_headers` entry on 2026-12-24, after its 2026-11-26 date.
 - The cookie banner and privacy policy (modal) describe Adsterra; `ads.txt` lists no sellers (no AdSense).
 
 ### Analytics
@@ -248,4 +248,33 @@ It writes the page to the served path (`/resume-templates/modern` → `resume-te
 | `/about`, `/privacy` | about.html, privacy.html | trust pages (privacy = the modal's text: keep in sync) |
 | `/404` (noindex) | 404.html | served for unknown URLs (`not_found_handling: "404-page"`) |
 
+| `/blog` | generated (tools/build_blog.py) | article list, newest first (CollectionPage); `noindex` and left out of the sitemap while there are no articles; header nav "Articles" |
+| `/blog/<slug>` | `content/blog/<slug>.md` | articles from the article factory (see *Blog*) |
+
 Template facts shown on the pages (`TEMPLATES` in the script) must match the templates' real behaviour (photo, columns, ATS). Examples in the guides are fictional and say so; do not add invented statistics, reviews or user counts.
+
+## Blog
+
+Articles are Markdown files in `content/blog/<slug>.md` (file name = URL slug; `content/` is in `.assetsignore`). They
+are written only with the workspace's article agent (`../article-agent`, see the root CLAUDE.md), which copies
+published articles here (`blog.postsDir` = `content/blog`). `python3 tools/build_pages.py` renders them with the same
+`render()` as every content page (header, footer, GA, ads like the guides: phone ad after the first paragraph, which
+becomes the `.lead`, and the in-content slot after the article; CTA at the end; "Keep reading" = other articles,
+same category first, else guides) into `blog/<slug>/index.html` (served at `/blog/<slug>`, `drop-trailing-slash`) and
+`blog/index.html`, adds them to `sitemap.xml` (lastmod = `updated` or `date`) and keeps the `## Articles` section of
+`llms.txt` in step. Commit the generated `blog/` with the article.
+
+- Front matter (YAML): `title`, `description`, `date` (ISO date or date-time), `category` required; `updated`, `tags`,
+  `cover {src, alt}` optional; `draft: true` is never published; `source {book, location}` is internal and never
+  rendered. A title ending in " | MakeCV" loses that suffix (the `<title>` adds it once).
+- Article page: H1 = title, category chip + "By the MakeCV team" + date, `<title>` "<title> | MakeCV", canonical
+  `https://makecv.org/blog/<slug>`, Open Graph `article:*` tags, JSON-LD Article (author Organization "The MakeCV
+  team", publisher MakeCV, datePublished, dateModified, articleSection, keywords, mainEntityOfPage) + BreadcrumbList.
+- The build fails on broken front matter, a bad slug, or a root-relative link to a page or file that does not exist
+  (including an article that is missing or still a draft). `/x/` and `https://makecv.org/x` links are rewritten to
+  `/x`. Raw HTML in the Markdown is escaped. A `blog/<slug>/` folder whose article was removed or became a draft is
+  deleted on the next build.
+- Styles: the `Blog` section at the end of `guide.css` (760px column, 17px text from 640px, list cards, quotes,
+  code, tables use `.table-wrap`).
+- The builder header links to `/blog` in English only (`hdr-blog` block, empty in ro/ru); the ro/ru footers link to
+  it as "(în engleză)" / "(на английском)".

@@ -44,5 +44,10 @@ Site: https://makecv.org · Contact: privacy@makecv.org
 - [Резюме без опыта работы](https://makecv.org/ru/rezyume-bez-opyta): resumes for students and graduates.
 - [Ключевые навыки для резюме](https://makecv.org/ru/navyki-dlya-rezyume): choosing skills for a vacancy, lists for 10 professions.
 
+## Articles
+- [All articles](https://makecv.org/blog): practical articles from the MakeCV team, newest first.
+- [7.4 seconds and an ATS: how a resume gets read](https://makecv.org/blog/resume-7-seconds-and-ats): Recruiters in a 2018 study skimmed a resume for about 7.4 seconds, and 487 of the Fortune 500 had an ATS, so lay out and tailor your resume to work for both.
+- [Endless applying and four other job search faults](https://makecv.org/blog/endless-applying-and-job-search-faults): Five faults that weaken a job search, from endless applying to an offer call with no question ready, and how to fix each one.
+
 ## About
 - [About MakeCV](https://makecv.org/about) · [Privacy policy](https://makecv.org/privacy) · [Sitemap](https://makecv.org/sitemap.xml)

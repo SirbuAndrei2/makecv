@@ -11,7 +11,8 @@
   "/about": "/about",
   "/resume-format": "/resume-format",
   "/resume-vs-cv": "/resume-vs-cv",
-  "/cv-template": "/cv-template"
+  "/cv-template": "/cv-template",
+  "/blog": "/blog"
  },
  "js": {
   "lang": "ru",
@@ -476,6 +477,10 @@
    [
     "/",
     "MakeCV на английском"
+   ],
+   [
+    "/blog",
+    "Статьи (на английском)"
    ],
    [
     "/about",

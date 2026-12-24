@@ -11,7 +11,8 @@
   "/about": "/about",
   "/resume-format": "/resume-format",
   "/resume-vs-cv": "/resume-vs-cv",
-  "/cv-template": "/cv-template"
+  "/cv-template": "/cv-template",
+  "/blog": "/blog"
  },
  "js": {
   "months": [
@@ -470,6 +471,10 @@
    [
     "/",
     "MakeCV în engleză"
+   ],
+   [
+    "/blog",
+    "Articole (în engleză)"
    ],
    [
     "/about",

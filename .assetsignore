@@ -18,3 +18,6 @@ tests
 
 # marketing material (Pinterest images, copy), not part of the site
 marketing
+
+# blog sources (Markdown + front matter with internal source notes); tools/build_blog.py renders them into blog/
+content
