@@ -50,6 +50,7 @@ Site: https://makecv.org · Contact: privacy@makecv.org
 
 ## Articles
 - [All articles](https://makecv.org/blog): practical articles from the MakeCV team, newest first.
+- [Where to find resume keywords before you write a line](https://makecv.org/blog/resume-keywords-where-to-find-them): A blank summary and no idea which words to use: job postings, O*NET OnLine and CareerOneStop's keyword tips are where resume keywords come from.
 - [Career change when nothing interests you: 4 faults](https://makecv.org/blog/career-change-nothing-interests-you): Nothing interests you and every plan for a new field stalls. Four faults that keep a career change on paper, and the step that gets each one moving.
 - [One resume for every job, or one per posting?](https://makecv.org/blog/resume-7-seconds-and-ats): Tailoring a resume to each posting takes research, and a 7.4-second skim and an ATS reward a clean layout. Here is the method, the layout and the page limit.
 - [A list of about 40 employers replaces endless applying](https://makecv.org/blog/endless-applying-and-job-search-faults): A search that has turned into endless applying can run on a list of about 40 target employers, a few peers who read your resume and a prepared offer call.
