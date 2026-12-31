@@ -90,7 +90,7 @@ TEMPLATES = {
                "photo": "Optional, round, in the sidebar (nothing shown if you skip it)", "look": "Navy sidebar, teal accents, skill bars",
                "best": "IT, marketing, sales, startups"},
     "aurora": {"key": "aurora", "name": "Aurora", "ats": "Fair", "columns": "Header + two columns below",
-               "photo": "Optional, round (nothing shown if you skip it)", "look": "Gradient edge stripe, colourful skill pills",
+               "photo": "Optional, round (nothing shown if you skip it)", "look": "Gradient edge stripe, colorful skill pills",
                "best": "Marketing, communications, customer success"},
     "creative": {"key": "creativ", "name": "Creative", "ats": "Fair", "columns": "Gradient header + card grid",
                  "photo": "Optional, round, in the header (nothing shown if you skip it)", "look": "Purple-to-cyan gradient, cards",
